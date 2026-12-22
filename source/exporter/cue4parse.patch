@@ -1,0 +1,18 @@
+diff --git a/CUE4Parse/UE4/Objects/Engine/Animation/FAttributeCurve.cs b/CUE4Parse/UE4/Objects/Engine/Animation/FAttributeCurve.cs
+index 3ca5fbb3..12f1c864 100644
+--- a/CUE4Parse/UE4/Objects/Engine/Animation/FAttributeCurve.cs
++++ b/CUE4Parse/UE4/Objects/Engine/Animation/FAttributeCurve.cs
+@@ -29,6 +29,13 @@ public FAttributeCurve(FAssetArchive Ar)
+         if( assetPath.Text.StartsWith("/Script"))
+         {
+             var ScriptStructType = ScriptStructPath.AssetPathName.Text.SubstringAfterLast('.');
++            // fix: RelativeBodyAnnotationRef values are stored raw
++            // (FTopLevelAssetPath 16 B + float Time + 4 B padding = 24 B each, verified in Emote_IndieBucket_CMM) -> skip
++            if (ScriptStructType == "RelativeBodyAnnotationRef")
++            {
++                Ar.Position += Keys.Length * 24L;
++                return;
++            }
+             Values = new FStructFallback[Keys.Length];
+             for (var i = 0; i < Keys.Length; i++)
+             {

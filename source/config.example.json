@@ -1,0 +1,13 @@
+{
+  "fortnite": "C:\\Program Files\\Epic Games\\Fortnite\\FortniteGame\\Content\\Paks",
+  "unreal_version": "GAME_UE6_0",
+  "aes_url": "https://uedb.dev/svc/api/v1/fortnite/aes",
+  "mappings_url": "https://uedb.dev/svc/api/v1/fortnite/mappings",
+  "use_fmodel": "yes",
+  "streamed_files": "no",
+  "gta6": "C:\\GTA VI",
+  "launcher": "C:\\vodka-win64",
+  "sixng": "C:\\tools\\sixng\\sixng.exe",
+  "openrage": "C:\\tools\\openrage\\openrage-cli.exe",
+  "work": "work"
+}

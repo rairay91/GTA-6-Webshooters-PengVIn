@@ -1,0 +1,8 @@
+name = "Spider-Man Web Shooters"
+version = "1.0.0"
+author = "Web Shooters contributors"
+description = "Fortnite-style web swinging for GTA VI through PengVIn's VISE bridge."
+library = "libwebshooters.so"
+requires = ["vise"]
+enabled = false
+abi = "1.4"
