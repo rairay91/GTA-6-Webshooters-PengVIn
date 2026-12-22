@@ -30,6 +30,9 @@ The result is `build/libwebshooters.so`.
 
 ## Install
 
+First install this - https://github.com/ragetools/openrage
+And make sure to add this ~/.local/bin to PATH if not exist. Check by 'echo "$PATH"'
+
 Find your PengVIn mods directory in Launcher → Mods → Open folder. Then:
 
 ```sh
