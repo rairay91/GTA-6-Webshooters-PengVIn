@@ -1,3 +1,5 @@
+Credits - https://github.com/dreddsy/GTA-6-Webshooters
+
 # Spider-Man Web Shooters — PengVIn native package
 
 This is a Linux/PengVIn integration package for the GPL-3.0 GTA VI Web Shooters source project. It does **not** run the game under Wine/Proton. The native `.so` uses PengVIn ABI v1 and PengVIn's VISE event bridge to register the original Luau script with the already-installed Linux VISE host.
